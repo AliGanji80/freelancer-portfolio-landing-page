@@ -1,20 +1,31 @@
 # Avada Freelancer Portfolio
 
-\<p align="center">   A Personal Portfolio Landing Page   \<br>   طراحی یک صفحه شخصی و معرفی نمونه‌کار \</p>
+<p align="center">
+  <strong>A Personal Portfolio Landing Page</strong>
+  <br>
+  طراحی یک صفحه شخصی و معرفی نمونه‌کار
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" alt="HTML5">   \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" alt="CSS3"> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+</p>
 
 ---
 
 ## 🌐 Live Demo
 
-🔗 [**View Live Project**](https://aliganji80.github.io/freelancer-portfolio-landing-page/)
+<p align="center">
+  <a href="https://aliganji80.github.io/freelancer-portfolio-landing-page/">
+    <strong>🚀 View Live Project</strong>
+  </a>
+</p>
 
 ---
 
 ## 📌 About The Project | درباره پروژه
 
-**English**
+### English
 
 Avada Freelancer Portfolio is a personal portfolio landing page developed as a front-end practice project.
 
@@ -22,7 +33,7 @@ The project focuses on building a clean and visually appealing website layout us
 
 It includes multiple sections designed to introduce a freelancer, showcase portfolio items, and provide contact information.
 
-**فارسی**
+### فارسی
 
 این پروژه یک صفحه شخصی و معرفی نمونه‌کار است که با هدف تمرین و تقویت مهارت‌های توسعه فرانت‌اند طراحی و پیاده‌سازی شده است.
 
@@ -32,30 +43,30 @@ It includes multiple sections designed to introduce a freelancer, showcase portf
 
 ## ✨ Features | امکانات
 
-- Personal introduction section
-- About Me section
-- Portfolio showcase
-- Contact section with form layout
-- Custom footer design
-- Organized HTML structure
-- Custom CSS styling
+- Personal Introduction Section
+- About Me Section
+- Portfolio Showcase
+- Contact Section with Form Layout
+- Custom Footer Design
+- Organized HTML Structure
+- Custom CSS Styling
 
 ---
 
 ## 🛠️ Technologies Used | تکنولوژی‌های استفاده‌شده
 
-| Technology | Purpose                    |
-| :--------- | :------------------------- |
-| HTML5      | Page structure and content |
-| CSS3       | Styling and layout         |
-| SVG        | Icons and visual elements  |
+| Technology | Purpose |
+|:---|:---|
+| HTML5 | Page Structure and Content |
+| CSS3 | Styling and Layout |
+| SVG | Icons and Visual Elements |
 
 ---
 
 ## 📁 Project Structure | ساختار پروژه
 
 ```text
-avada-freelancer-portfolio/
+freelancer-portfolio-landing-page/
 │
 ├── index.html
 │
@@ -74,20 +85,25 @@ avada-freelancer-portfolio/
 
 ## 🚀 Getting Started | نحوه اجرا
 
-**English**
+### English
 
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/aliganji80/avada-freelancer-portfolio.git
+git clone https://github.com/aliganji80/freelancer-portfolio-landing-page.git
 ```
 
-2. Open the project folder.
+2. Navigate to the project directory:
+
+```bash
+cd freelancer-portfolio-landing-page
+```
+
 3. Open `index.html` in your browser.
 
-**فارسی**
+### فارسی
 
-۱. ابتدا ریپازیتوری را کلون کنید.
+۱. ریپازیتوری را کلون کنید.
 
 ۲. وارد پوشه پروژه شوید.
 
@@ -107,8 +123,8 @@ Front-End Developer
 
 ---
 
-\<p align="center">
-&#x20; Made with HTML & CSS by Ali Ganji
-&#x20; \<br>
-&#x20; \<b>Clean Code. Better UX.\</b>
-\</p>
+<p align="center">
+  Made with ❤️ using HTML & CSS by Ali Ganji
+  <br>
+  <strong>Clean Code. Better UX.</strong>
+</p>
